@@ -1,0 +1,14 @@
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/bin/Debug/net8.0/Questão 5
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/bin/Debug/net8.0/Questão 5.deps.json
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/bin/Debug/net8.0/Questão 5.runtimeconfig.json
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/bin/Debug/net8.0/Questão 5.dll
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/bin/Debug/net8.0/Questão 5.pdb
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.GeneratedMSBuildEditorConfig.editorconfig
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.AssemblyInfoInputs.cache
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.AssemblyInfo.cs
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.csproj.CoreCompileInputs.cache
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.dll
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/refint/Questão 5.dll
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.pdb
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/Questão 5.genruntimeconfig.cache
+/home/erick/Área de trabalho/C#/ATP Lista 2/Questão 5/obj/Debug/net8.0/ref/Questão 5.dll
